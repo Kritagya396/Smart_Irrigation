@@ -1,2 +1,2 @@
 # Smart_Irrigation
-IOT project for automatedd irrigation system
+IOT project for automated irrigation system
